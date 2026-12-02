@@ -20,13 +20,13 @@
     <text x="28" y="90"><tspan class="label">OS:</tspan> Windows / Fedora Linux / MacOS</text>
     <text x="28" y="114"><tspan class="label">LANGS:</tspan> Rust, Java, TypeScript, Kotlin</text>
     <text x="28" y="138"><tspan class="label">COMMITS (1Y):</tspan> 445 total</text>
-    <text x="28" y="162"><tspan class="label">STREAK:</tspan> 1 days <tspan class="bar-fill">█</tspan><tspan class="bar-empty">░░░░░░░░░░░░░░</tspan></text>
+    <text x="28" y="162"><tspan class="label">STREAK:</tspan> 0 days <tspan class="bar-fill"></tspan><tspan class="bar-empty">░░░░░░░░░░░░░░░</tspan></text>
     <text x="28" y="186"><tspan class="label">STATUS:</tspan> <tspan class="header">[ACTIVE]</tspan> 0x00A4 // streaming_ok</text>
 
     <text x="28" y="222" class="header">$ git log --oneline -3</text>
-    <text x="28" y="244">* e8d0646 - feat(ui): replace Windows tit...</text>
-    <text x="28" y="266">* e1e941d - Merge pull request #5 from pp...</text>
-    <text x="28" y="288">* 1230152 - Merge pull request #4 from pp...</text>
+    <text x="28" y="244">* a92c688 - test: pin OS reduced-motion p...</text>
+    <text x="28" y="266">* a1fe171 - chore: bump version to 0.1.1</text>
+    <text x="28" y="288">* 277313c - feat: renew the Wallora deskt...</text>
 
     <text x="28" y="318" class="header">$</text>
     <rect x="43" y="305" width="9" height="15" class="cursor" />
