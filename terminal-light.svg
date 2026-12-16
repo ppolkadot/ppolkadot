@@ -24,9 +24,9 @@
     <text x="28" y="186"><tspan class="label">STATUS:</tspan> <tspan class="header">[ACTIVE]</tspan> 0x00A4 // streaming_ok</text>
 
     <text x="28" y="222" class="header">$ git log --oneline -3</text>
-    <text x="28" y="244">* ba9223c - Merge pull request #2 from pp...</text>
-    <text x="28" y="266">* cdf9461 - fix(ui): visible glass, align...</text>
-    <text x="28" y="288">* 32c933e - feat(ui): backdrop blur, Pola...</text>
+    <text x="28" y="244">* cdf9461 - fix(ui): visible glass, align...</text>
+    <text x="28" y="266">* 32c933e - feat(ui): backdrop blur, Pola...</text>
+    <text x="28" y="288">* 2fb127b - feat(installer): remember sho...</text>
 
     <text x="28" y="318" class="header">$</text>
     <rect x="43" y="305" width="9" height="15" class="cursor" />
